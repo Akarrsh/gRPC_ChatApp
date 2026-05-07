@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: test
+  datasource:
+    url: jdbc:postgresql://localhost:5432/chatapp
+    username: chatapp
+    password: chatapp
+  jpa:
+    hibernate:
+      ddl-auto: update     # auto-creates tables from @Entity classes; use 'validate' or 'none' in prod
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true         # optional — logs SQ
